@@ -15,4 +15,17 @@ data = {
     "NT" :[35,55,42,63]
 }
 df = pd.DataFrame(data)
-print(df)
+# print(df)
+# print(df.shape) #rows and cols
+# print(df.columns)
+# print(df.index)
+# print(df.size)
+# print(df.dtypes)
+
+# selecting rows and cols
+# selecting 1 col
+print(df['Python'])
+# selecting rows
+print(df.loc[3])
+print(df.loc[1:2])
+print(df.loc[0,'Python'])
