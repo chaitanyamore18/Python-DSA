@@ -1,0 +1,46 @@
+import pandas as pd
+df = pd.read_csv("C:\\DSA py practice\\Python\\numpy and pandas\\sales.csv")
+# print(df)
+
+# #Displaying first five records
+# print(df.head())
+
+# #Displaying last five records
+# print(df.tail())
+
+
+# #Check the no of rows and columns
+# print(df.shape)
+
+# #Understand the column datatype and not- null values
+# print(df.info())
+
+# #Statistical summary of the dataset
+# print(df.describe())
+
+# #Unique category
+# print(df["Category"].unique())
+
+# #Count the occurance of products of each unique category
+# print(df["Category"].value_counts())
+
+# #Filtering and sorting
+
+# #product based on price
+# exp_product = df[df["Price"]>100]
+# print(exp_product)
+
+# #Filtering data based on multiple conditions
+# res = df[
+#         (df["Category"]=="Electronics") &
+#         (df["Price"]>50)
+# ]
+# print(res)
+
+# #Sort products by price
+# sorted_df = df.sort_values(
+#     by = "Price",
+#     ascending=False
+# )
+# print(sorted_df)
+
