@@ -44,3 +44,9 @@ df = pd.read_csv("C:\\DSA py practice\\Python\\numpy and pandas\\sales.csv")
 # )
 # print(sorted_df)
 
+#Sort based on multiple column
+sort_df = df.sort_values(
+    by=["Category","Price"],
+    ascending=[True,False]  #asc for category and desc for price
+)
+print(sort_df)
