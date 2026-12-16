@@ -37,3 +37,28 @@ print('student wise avg:',std_avg)
 # plt.grid(True)
 # plt.show()
 
+# #2. Bar chart - student wise avg
+# plt.bar(
+#     students,
+#     std_avg,
+#     color = ['orange','blue','green','pink','red']
+# )
+# plt.title('student wise avg')
+# plt.xlabel('students')
+# plt.ylabel('avg marks')
+# plt.ylim(0,100)
+# plt.grid(axis='y')
+# plt.show()
+
+#multiple line plots
+plt.plot(subjects, marks[0], marker='o',label='charu')
+plt.plot(subjects, marks[1], marker='s',label='bharat')
+plt.plot(subjects, marks[2], marker='^',label='swara')
+plt.plot(subjects, marks[3], marker='d',label='ashish')
+plt.plot(subjects, marks[4], marker='d',label='rohan')
+plt.title('subject wise student performance')
+plt.xlabel('subjects')
+plt.ylabel('marks')
+plt.legend()
+plt.grid(True)
+plt.show()
