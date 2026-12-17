@@ -50,15 +50,28 @@ print('student wise avg:',std_avg)
 # plt.grid(axis='y')
 # plt.show()
 
-#multiple line plots
-plt.plot(subjects, marks[0], marker='o',label='charu')
-plt.plot(subjects, marks[1], marker='s',label='bharat')
-plt.plot(subjects, marks[2], marker='^',label='swara')
-plt.plot(subjects, marks[3], marker='d',label='ashish')
-plt.plot(subjects, marks[4], marker='d',label='rohan')
-plt.title('subject wise student performance')
-plt.xlabel('subjects')
-plt.ylabel('marks')
-plt.legend()
+# #multiple line plots
+# plt.plot(subjects, marks[0], marker='o',label='charu')
+# plt.plot(subjects, marks[1], marker='s',label='bharat')
+# plt.plot(subjects, marks[2], marker='^',label='swara')
+# plt.plot(subjects, marks[3], marker='d',label='ashish')
+# plt.plot(subjects, marks[4], marker='d',label='rohan')
+# plt.title('subject wise student performance')
+# plt.xlabel('subjects')
+# plt.ylabel('marks')
+# plt.legend()
+# plt.grid(True)
+# plt.show()
+
+#scatter plot - student performance
+plt.scatter(
+    sub_avg,
+    sub_avg[:4],
+    color='orange',
+    s = 100
+)
+plt.title('scatter plot')
+plt.xlabel('subject average')
+plt.ylabel('student average')
 plt.grid(True)
 plt.show()
