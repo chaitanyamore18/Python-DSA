@@ -28,5 +28,5 @@ print(df)
 # print(df.duplicated())
 
 # #remove duplicate records
-# df = df.drop_duplicates(subset="Name")
+# df = df.drop_duplicates(subset=["Name"])
 # print(df)

@@ -40,9 +40,10 @@ print('\ntop 5 ranked customers by tip percentage:')
 print(tips[['total_bill','tip','tip_percent','tip_rank']].head())
 
 # 5. Scatter plot: total bill vs tip
-plt.figure(figsize=(8, 6))
-plt.scatter(tips['total_bill'], tips['tip'], color='teal', alpha=0.7, edgecolors='k')
-
+plt.scatter(
+    tips['total_bill'],
+    tips['tip']
+)
 plt.title('Scatter Plot: Total Bill vs Tip')
 plt.xlabel('Total Bill')
 plt.ylabel('Tip')

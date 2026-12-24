@@ -59,15 +59,15 @@ df = pd.read_csv('C:\\DSA py practice\\Python\\numpy and pandas\\sales.csv')
 
 #line plot = revenue by order
 #Line plot - Revenue by order
-plt.plot(
-	df["OrderID"],
-	df["Revenue"],
-	color="orange",
-	marker="s"
-)
+# plt.plot(
+# 	df["OrderID"],
+# 	df["Revenue"],
+# 	color="orange",
+# 	marker="s"
+# )
 
-plt.title("Revenue Across Orders")
-plt.xlabel("OrderID")
-plt.ylabel("Revenue")
-plt.grid(False)
-plt.show()
+# plt.title("Revenue Across Orders")
+# plt.xlabel("OrderID")
+# plt.ylabel("Revenue")
+# plt.grid(False)
+# plt.show()
