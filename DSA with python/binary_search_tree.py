@@ -143,13 +143,13 @@ b1.insert(Node(70))
 # print()
 # b1.findminmax(b1.root)
 
-# b1.del_node(b1.root, 65)
-# b1.inorder(b1.root)
+b1.del_node(b1.root, 65)
+b1.inorder(b1.root)
 
 # if b1.search(10):
 #     print("\nFound the node")
 # else:
 #     print("Not found")
 
-print("\nLevel order")
-b1.level_order(b1.root)
+# print("\nLevel order")
+# b1.level_order(b1.root)
